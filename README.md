@@ -905,14 +905,6 @@ Si las condiciones del reto no autorizan la redistribución, se deben retirar la
 - Instrucciones de reproducción.
 
 ---
-
-## Autores
-
-- **[Nombre completo del integrante 1]**
-- **[Nombre completo del integrante 2]**
-
----
-
 ## Agradecimientos
 
 Proyecto desarrollado en el marco del **Reto EPM 2026: Inteligencia energética del hogar**.
