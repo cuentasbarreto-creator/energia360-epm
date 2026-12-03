@@ -20,8 +20,8 @@ La solución permite:
 
 ## Integrantes
 
-- **[Nombre completo del integrante 1]**
-- **[Nombre completo del integrante 2]**
+- **Miguel Ángel Cuentas Barreto**
+- **Alejandro José Cañate Angulo**
 
 ---
 
